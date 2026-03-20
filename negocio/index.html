@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>tu lugar</title>
+</head>
+<body>
+    <h1>tu lugar</h1>
+
+    <div>
+        <h2>pantalon baggy</h2>
+        <img src="panti 1.jpeg" width="400" height="400"/>
+        <p>Talles: 40, 42, 44, 46</p>
+        <p>$42.000</p>
+        <button onclick="comprar('pantalon baggy')">comprar</button>
+    </div>
+
+    <div>
+        <h2>jean baggy negro</h2>
+        <img src="panti 2.jpeg" width="400" height="500" />
+        <p>Talles: 40, 42, 44, 46</p>
+        <p>$41.000</p>
+        <button onclick="comprar('jean baggy negro')">compra</button>
+    </div>
+    <script>
+        function comprar(producto){
+            let numero = "2644456371"; // my numero
+            let mensaje = "hola, quiero comprar: " + producto;
+            let url = "https://wa.me/" + numero + "?text=" + encodeURIComponent(mensaje);
+            window.open(url, "_blank");
+        }
+    </script>
+</body>
+</html>
